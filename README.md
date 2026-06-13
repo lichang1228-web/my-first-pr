@@ -6,5 +6,6 @@ This is a practice repository.
 - Created to practice making pull requests
 - Author: ZhenPeng
 
-## Receiving
+## Getting Started
 Learning GitHub workflow step by step.
+Clone this repo and start exploring!
